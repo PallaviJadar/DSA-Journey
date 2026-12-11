@@ -1,8 +1,10 @@
 # 🚀 DSA Journey with Java
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge](https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Learning-success?style=for-the-badge](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-00599C?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Status-Consistently_Learning-success?style=for-the-badge)
 
-\<p align="center">   \<i>Think. Code. Debug. Learn. Repeat. 💻\</i> \</p>
+*Think. Code. Debug. Learn. Repeat. 💻*
 
 ---
 
@@ -18,17 +20,17 @@ Every program here represents a concept I've practised, a problem I've attempted
 
 ## 📚 What I'm Learning
 
-| Category          | Topics                                                 |
-| ----------------- | ------------------------------------------------------ |
-| Java Fundamentals | Variables, Data Types, Operators, Conditions, Loops    |
-| Number Problems   | Prime Numbers, Palindrome, Armstrong, Digit Operations |
-| Patterns          | Pattern Printing, Nested Loops                         |
-| Arrays            | Traversal, Reversal, Searching, Manipulation           |
-| Strings           | Character Operations, String Manipulation              |
-| Subarrays         | Subarray Generation, Maximum Subarray Sum              |
-| Algorithms        | Linear Search, Binary Search, Prefix Sum               |
-| Collections       | ArrayList, HashMap and Collection Basics               |
-| Problem Solving   | LeetCode and coding practice                           |
+| Category | Topics |
+|---|---|
+| Java Fundamentals | Variables, Data Types, Operators, Conditions, Loops |
+| Number Problems | Prime Numbers, Palindrome, Armstrong, Digit Operations |
+| Patterns | Pattern Printing, Nested Loops |
+| Arrays | Traversal, Reversal, Searching, Manipulation |
+| Strings | Character Operations, String Manipulation |
+| Subarrays | Subarray Generation, Maximum Subarray Sum |
+| Algorithms | Linear Search, Binary Search, Prefix Sum |
+| Collections | ArrayList, HashMap and Collection Basics |
+| Problem Solving | LeetCode and coding practice |
 
 ## 🧠 DSA Patterns & Practice
 
@@ -95,6 +97,4 @@ This repository will continue to grow with my daily practice, new concepts, codi
 
 ---
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my repository!
-\</p>
+⭐ Thanks for visiting my repository!
