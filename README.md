@@ -1,6 +1,6 @@
 # 🚀 DSA Journey with Java
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge](https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Consistently%20Learning-success?style=for-the-badge](https://img.shields.io/badge/Status-Consistently%20Learning-success?style=for-the-badge)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge](https://img.shields.io/badge/Focus-DSA-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Learning-success?style=for-the-badge](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)" /> \</p>
 
 \<p align="center">   \<i>Think. Code. Debug. Learn. Repeat. 💻\</i> \</p>
 
